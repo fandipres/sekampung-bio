@@ -2,9 +2,9 @@
  "format": 1,
  "modul": {
   "batak-toba": {
-   "versi": 8,
+   "versi": 9,
    "berkas": "batak-toba.json",
-   "sha256": "5da41ad003b9fc8163d27c06e739f0c93888bbadc33c29f23fb6ff8532798580"
+   "sha256": "10669e3c6bd2b201fd03d5dd7c8a3ab0dfcbae16804a8671e51b197c5c2c294a"
   },
   "karo": {
    "versi": 1,

@@ -3,9 +3,12 @@
  "nama": "Batak Toba",
  "rumpun": "batak",
  "labelKelompok": "marga",
- "versiData": 8,
+ "versiData": 9,
  "fiktif": false,
  "divalidasi": false,
+ "validator": [
+  "Fandi Presly Simamora"
+ ],
  "daerahVarian": [],
  "marga": [
   {
